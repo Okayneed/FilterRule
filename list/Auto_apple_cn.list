@@ -1,9 +1,9 @@
 # Apple & iCloud China (Auto-Generated)
 # Maintained by: scripts/generate_apple.py
-# Last Updated: 2026-11-30 11:09 CST
+# Last Updated: 2026-12-01 18:26 CST
 # Source: v2fly/domain-list-community
-# Total Rules: 905
-# Status: No Changes
+# Total Rules: 910
+# Status: Updated
 
 host, a1.mzstatic.com
 host, a2.mzstatic.com
@@ -21,7 +21,6 @@ host, api-edge.apps.apple.com
 host, app-site-association.cdn-apple.com
 host, appldnld.apple.com
 host, appldnld.g.aaplimg.com
-host, apple.com.akadns.net
 host, appleid.cdn-apple.com
 host, apps.mzstatic.com
 host, cds-cdn.v.aaplimg.com
@@ -45,7 +44,6 @@ host, clientflow.apple.com
 host, clientflow.apple.com.akadns.net
 host, cn-smp-paymentservices.apple.com
 host, communities.apple.com
-host, configuration-lb.ls-apple.com.akadns.net
 host, configuration.apple.com
 host, configuration.apple.com.akadns.net
 host, configuration.ls.apple.com
@@ -121,7 +119,6 @@ host, pba0.apple.com
 host, probe.siri.apple.com
 host, prod-support.apple-support.akadns.net
 host, publicassets.cdn-apple.com
-host, push-apple.com.akadns.net
 host, s.mzstatic.com
 host, s1.mzstatic.com
 host, s2.mzstatic.com
@@ -169,7 +166,6 @@ host, weather-data.apple.com.akadns.net
 host, weather-map.apple.com
 host, weather-map2.apple.com
 host, weatherkit.apple.com
-host, www-cdn.icloud.com.akadns.net
 host, www.apple.com
 host, www.apple.com.edgekey.net.globalredir.akadns.net
 host, www.support.apple.com
@@ -229,6 +225,7 @@ host-suffix, apple-store.cn
 host-suffix, apple-store.net
 host-suffix, apple-store.wang
 host-suffix, apple-studies.com
+host-suffix, apple-support.akadns.net
 host-suffix, apple-usa.net
 host-suffix, apple-watch.com.ru
 host-suffix, apple.ae
@@ -252,6 +249,7 @@ host-suffix, apple.co.th
 host-suffix, apple.co.uk
 host-suffix, apple.com
 host-suffix, apple.com.af
+host-suffix, apple.com.akadns.net
 host-suffix, apple.com.au
 host-suffix, apple.com.bo
 host-suffix, apple.com.br
@@ -259,6 +257,7 @@ host-suffix, apple.com.cn
 host-suffix, apple.com.co
 host-suffix, apple.com.de
 host-suffix, apple.com.do
+host-suffix, apple.com.edgekey.net
 host-suffix, apple.com.gr
 host-suffix, apple.com.gy
 host-suffix, apple.com.jm
@@ -546,6 +545,7 @@ host-suffix, captive.apple.com
 host-suffix, carbon.com
 host-suffix, catalina.hk
 host-suffix, cdn-apple.com
+host-suffix, cdn-apple.com.akadns.net
 host-suffix, chomp.com
 host-suffix, cooliphonecasesstore.com
 host-suffix, coreml.net
@@ -619,7 +619,9 @@ host-suffix, icloud-isupport.com
 host-suffix, icloud-sandbox.com
 host-suffix, icloud.ch
 host-suffix, icloud.com
+host-suffix, icloud.com.akadns.net
 host-suffix, icloud.com.cn
+host-suffix, icloud.com.edgekey.net
 host-suffix, icloud.de
 host-suffix, icloud.ee
 host-suffix, icloud.fi
@@ -805,6 +807,7 @@ host-suffix, livephotos.cn
 host-suffix, livephotos.com.cn
 host-suffix, livephotos.tv
 host-suffix, lojaiphone.com.br
+host-suffix, ls-apple.com.akadns.net
 host-suffix, mac-mini.com
 host-suffix, mac.com
 host-suffix, mac.com.au
@@ -862,9 +865,11 @@ host-suffix, next.com
 host-suffix, offrezdesipods.com
 host-suffix, onlineapplestore.com
 host-suffix, onlyiphone5case.com
+host-suffix, origin-apple.com.akadns.net
 host-suffix, overapple.com
 host-suffix, powerbook.eu
 host-suffix, pullstring.net
+host-suffix, push-apple.com.akadns.net
 host-suffix, quatrowireless.com
 host-suffix, quicktime.cc
 host-suffix, quicktime.com
