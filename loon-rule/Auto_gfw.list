@@ -1,9 +1,9 @@
 # GFWList (Auto-Generated)
 # Maintained by: scripts/generate_gfw.py
-# Last Updated: 2026-12-10 18:11 CST
+# Last Updated: 2026-12-11 19:24 CST
 # Source: gfwlist/gfwlist
-# Total Rules: 4148
-# Status: No Changes
+# Total Rules: 4150
+# Status: Updated
 
 DOMAIN-SUFFIX,000webhost.com
 DOMAIN-SUFFIX,1-apple.com.tw
@@ -515,6 +515,7 @@ DOMAIN-SUFFIX,business-humanrights.org
 DOMAIN-SUFFIX,business.page
 DOMAIN-SUFFIX,businessinsider.com
 DOMAIN-SUFFIX,businesstoday.com.tw
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buzzorange.com
 DOMAIN-SUFFIX,buzzsprout.com
 DOMAIN-SUFFIX,bvpn.com
@@ -742,6 +743,7 @@ DOMAIN-SUFFIX,codeshare.io
 DOMAIN-SUFFIX,codeskulptor.org
 DOMAIN-SUFFIX,cofacts.tw
 DOMAIN-SUFFIX,coffeemanga.to
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,coinbene.com
 DOMAIN-SUFFIX,coinex.com

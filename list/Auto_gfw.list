@@ -1,9 +1,9 @@
 # GFWList (Auto-Generated)
 # Maintained by: scripts/generate_gfw.py
-# Last Updated: 2026-12-10 18:11 CST
+# Last Updated: 2026-12-11 19:24 CST
 # Source: gfwlist/gfwlist
-# Total Rules: 4148
-# Status: No Changes
+# Total Rules: 4150
+# Status: Updated
 
 host-suffix, 000webhost.com
 host-suffix, 1-apple.com.tw
@@ -515,6 +515,7 @@ host-suffix, business-humanrights.org
 host-suffix, business.page
 host-suffix, businessinsider.com
 host-suffix, businesstoday.com.tw
+host-suffix, buygpt.pro
 host-suffix, buzzorange.com
 host-suffix, buzzsprout.com
 host-suffix, bvpn.com
@@ -742,6 +743,7 @@ host-suffix, codeshare.io
 host-suffix, codeskulptor.org
 host-suffix, cofacts.tw
 host-suffix, coffeemanga.to
+host-suffix, cohere.com
 host-suffix, coinbase.com
 host-suffix, coinbene.com
 host-suffix, coinex.com
