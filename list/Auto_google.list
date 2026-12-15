@@ -1,9 +1,9 @@
 # Google Rules (Auto-Generated)
 # Maintained by: scripts/generate_proxy_apps.py
-# Last Updated: 2026-12-14 17:52 CST
+# Last Updated: 2026-12-15 23:56 CST
 # Source: v2fly/domain-list-community
-# Total Rules: 644
-# Status: No Changes
+# Total Rules: 645
+# Status: Updated
 
 host, 2mdn-cn.net
 host, 2mdn.net
@@ -201,6 +201,7 @@ host-suffix, docs.new
 host-suffix, doubleclick-cn.net
 host-suffix, doubleclick.cn
 host-suffix, doubleclick.com
+host-suffix, doubleclick.ne.jp
 host-suffix, doubleclick.net
 host-suffix, episodic.com
 host-suffix, fcmatch.google.com
