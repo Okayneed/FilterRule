@@ -1,9 +1,9 @@
 # GFWList (Auto-Generated)
 # Maintained by: scripts/generate_gfw.py
-# Last Updated: 2026-12-17 10:04 CST
+# Last Updated: 2026-12-18 09:15 CST
 # Source: gfwlist/gfwlist
-# Total Rules: 4150
-# Status: No Changes
+# Total Rules: 4151
+# Status: Updated
 
 host-suffix, 000webhost.com
 host-suffix, 1-apple.com.tw
@@ -2359,6 +2359,7 @@ host-suffix, mmaaxx.com
 host-suffix, mobatek.net
 host-suffix, mobile01.com
 host-suffix, mobileways.de
+host-suffix, mobilism.org
 host-suffix, mod.io
 host-suffix, modernchinastudies.org
 host-suffix, moeerolibrary.com
