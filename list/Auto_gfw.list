@@ -1,8 +1,8 @@
 # GFWList (Auto-Generated)
 # Maintained by: scripts/generate_gfw.py
-# Last Updated: 2026-12-18 09:15 CST
+# Last Updated: 2026-12-19 09:02 CST
 # Source: gfwlist/gfwlist
-# Total Rules: 4151
+# Total Rules: 4154
 # Status: Updated
 
 host-suffix, 000webhost.com
@@ -1005,6 +1005,7 @@ host-suffix, edx-cdn.org
 host-suffix, eesti.ee
 host-suffix, eevpn.com
 host-suffix, efksoft.com
+host-suffix, ehgt.org
 host-suffix, eic-av.com
 host-suffix, eireinikotaerukai.com
 host-suffix, eksisozluk.com
@@ -1966,6 +1967,7 @@ host-suffix, itch.io
 host-suffix, itemfix.com
 host-suffix, itiger.com
 host-suffix, itigerup.com
+host-suffix, itsacg.com
 host-suffix, itshidden.com
 host-suffix, iuhrdf.org
 host-suffix, ivacy.com
@@ -2507,6 +2509,7 @@ host-suffix, nfsc.press
 host-suffix, nfscofficial.com
 host-suffix, nftstorage.link
 host-suffix, nga.mil
+host-suffix, nhentai.com
 host-suffix, nhentai.net
 host-suffix, nic.cz.cc
 host-suffix, nic.gov
