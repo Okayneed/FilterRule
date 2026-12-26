@@ -1,9 +1,9 @@
 # GFWList (Auto-Generated)
 # Maintained by: scripts/generate_gfw.py
-# Last Updated: 2026-12-25 10:12 CST
+# Last Updated: 2026-12-26 10:03 CST
 # Source: gfwlist/gfwlist
-# Total Rules: 4154
-# Status: No Changes
+# Total Rules: 4155
+# Status: Updated
 
 DOMAIN-SUFFIX,000webhost.com
 DOMAIN-SUFFIX,1-apple.com.tw
@@ -3846,6 +3846,7 @@ DOMAIN-SUFFIX,wego.here.com
 DOMAIN-SUFFIX,weights.com
 DOMAIN-SUFFIX,weijingsheng.org
 DOMAIN-SUFFIX,weiming.info
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,welt.de
 DOMAIN-SUFFIX,wengewang.org
 DOMAIN-SUFFIX,wenxuecity.com

@@ -1,9 +1,9 @@
 # GFWList (Auto-Generated)
 # Maintained by: scripts/generate_gfw.py
-# Last Updated: 2026-12-25 10:12 CST
+# Last Updated: 2026-12-26 10:03 CST
 # Source: gfwlist/gfwlist
-# Total Rules: 4154
-# Status: No Changes
+# Total Rules: 4155
+# Status: Updated
 
 host-suffix, 000webhost.com
 host-suffix, 1-apple.com.tw
@@ -3846,6 +3846,7 @@ host-suffix, wego.here.com
 host-suffix, weights.com
 host-suffix, weijingsheng.org
 host-suffix, weiming.info
+host-suffix, welib.gl
 host-suffix, welt.de
 host-suffix, wengewang.org
 host-suffix, wenxuecity.com
