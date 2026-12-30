@@ -1,9 +1,9 @@
 # Apple & iCloud China (Auto-Generated)
 # Maintained by: scripts/generate_apple.py
-# Last Updated: 2026-12-29 12:08 CST
+# Last Updated: 2026-12-30 10:28 CST
 # Source: v2fly/domain-list-community
-# Total Rules: 910
-# Status: No Changes
+# Total Rules: 911
+# Status: Updated
 
 host, a1.mzstatic.com
 host, a2.mzstatic.com
@@ -51,6 +51,7 @@ host, cstat.apple.com
 host, cstat.cdn-apple.com
 host, dd-cdn.origin-apple.com.akadns.net
 host, dejavu.apple.com
+host, device-config.pcms.apple.com
 host, devimages-cdn.apple.com
 host, devstreaming-cdn.apple.com
 host, discussionschinese.apple.com
