@@ -1,9 +1,9 @@
 # Google Rules (Auto-Generated)
 # Maintained by: scripts/generate_proxy_apps.py
-# Last Updated: 2026-12-30 10:28 CST
+# Last Updated: 2026-12-31 10:14 CST
 # Source: v2fly/domain-list-community
-# Total Rules: 645
-# Status: No Changes
+# Total Rules: 647
+# Status: Updated
 
 host, 2mdn-cn.net
 host, 2mdn.net
@@ -122,6 +122,7 @@ host-suffix, adgoogle.net
 host-suffix, admeld.com
 host-suffix, admob-cn.com
 host-suffix, admob.com
+host-suffix, adsbygoogle.com
 host-suffix, adsense.com
 host-suffix, adsensecustomsearchads.com
 host-suffix, adsenseformobileapps.com
@@ -468,6 +469,7 @@ host-suffix, googleearth.com
 host-suffix, googlefiber.com
 host-suffix, googlefiber.net
 host-suffix, googlefinland.com
+host-suffix, googlegroups.com
 host-suffix, googlemail.com
 host-suffix, googlemaps.com
 host-suffix, googleoptimize-cn.com
